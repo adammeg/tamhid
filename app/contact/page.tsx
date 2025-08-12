@@ -150,9 +150,16 @@ export default function ContactPage() {
                   <CardTitle className="text-xl">موقعنا</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="h-72 rounded-xl bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-muted-foreground">
-                    خريطة الموقع
-                  </div>
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.4747401178365!2d46.643323375369434!3d24.81343347796009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2ee5607782b7a1%3A0xaceaaed597693c3!2sTamhid!5e0!3m2!1sfr!2stn!4v1755023155549!5m2!1sfr!2stn"
+                    width="100%"
+                    height="290"
+                    style={{ border: 0, borderRadius: '0.75rem', width: '100%' }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Tamhid Location"
+                  ></iframe>
                 </CardContent>
               </Card>
             </div>

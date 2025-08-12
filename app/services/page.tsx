@@ -75,7 +75,7 @@ export default function ServicesPage() {
                       <div key={i} className="flex items-center text-sm text-muted-foreground">
                         <CheckCircle className="h-4 w-4 text-blue-600 ml-2" />
                         {f}
-                      </div>
+                  </div>
                     ))}
                   </div>
                   <div className="mt-5 flex gap-3">
